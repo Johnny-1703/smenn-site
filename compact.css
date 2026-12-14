@@ -1,0 +1,76 @@
+/* Compact editorial sizing; leave interactive controls and body copy readable. */
+:root{--content-width:1360px;--gutter:clamp(20px,3.8vw,56px)}
+.shell,.top-inner,.about-page .shell,.about-page .top-inner{max-width:var(--content-width)}
+.about-page{--gutter:clamp(20px,3.8vw,56px)}
+.section{padding-block:clamp(40px,4.7vw,72px)}
+.section-head{margin-bottom:24px}
+.section-head h2,#partners .section-head h2,#map .section-head h2,.about-detail .section-head h2,.about h2,.contact h2{font-size:clamp(34px,4.5vw,68px);line-height:1.04}
+.hero{min-height:clamp(530px,calc(85svh - 68px),740px)}
+.hero-grid{gap:clamp(32px,6vh,74px);padding-bottom:23px}
+.hero-copy{max-width:740px;padding-top:68px}
+.hero h1{font-size:clamp(64px,9vw,140px);margin-bottom:18px}
+.hero-copy p:not(.eyebrow){font-size:clamp(16px,1.35vw,19px);margin-bottom:21px}
+.hero-label{margin-bottom:23px}
+.hero-scroll{left:54%}
+#projects{padding-bottom:clamp(35px,4.7vw,68px)}
+.cards:not(.archive),.updates{margin-inline:0;gap:14px}
+.cards:not(.archive) .project-card{min-height:clamp(270px,29vw,420px);border:1px solid var(--rule);border-radius:8px}
+.cards:not(.archive) .card-text{padding:clamp(16px,2.4vw,32px)}
+.cards:not(.archive) .card-text strong{font-size:clamp(29px,4.2vw,58px)}
+.cards:not(.archive) .card-text small{font-size:14px}
+.cards:not(.archive) .tag{top:14px;left:15px}
+.cards:not(.archive) .arrow{width:42px;height:42px}
+.cards.archive{padding-bottom:0}
+.archive .project-card{min-height:clamp(180px,20vw,255px)}
+.archive .card-text strong{font-size:clamp(21px,2.2vw,30px)}
+.wide-band{padding-bottom:clamp(40px,4.7vw,72px)}
+.report{min-height:clamp(212px,23vw,320px);border:1px solid var(--rule);border-radius:8px}
+.report-copy{padding:clamp(15px,2.3vw,30px)}
+.report-copy h3{font-size:clamp(24px,3.2vw,42px)}
+.detail-wrap{padding-block:clamp(20px,3.1vw,44px)}
+.detail-top{margin:0 0 22px;min-height:clamp(278px,32vw,475px);padding:clamp(20px,3.9vw,46px);overflow:hidden;border-radius:8px}
+.detail-top h2{font-size:clamp(35px,5.2vw,75px);line-height:1.02}
+.panel{padding:clamp(16px,2.35vw,30px)}
+.panel h3{font-size:clamp(22px,2.6vw,32px)}
+.about p:not(.eyebrow){font-size:clamp(17px,1.6vw,22px)}
+.contact{padding-block:clamp(42px,5vw,72px)}
+.contact-links a:not(.sub-link){font-size:clamp(21px,2.3vw,35px)}
+.map-stage{height:clamp(360px,36vw,500px)}
+.about-intro{gap:clamp(24px,4vw,58px);padding-block:clamp(34px,5vw,72px)}
+.about-intro h1{font-size:clamp(37px,5.2vw,74px);white-space:normal;margin-bottom:16px}
+.about-lead{font-size:clamp(16px,1.45vw,20px)}
+.about-detail h3,.timeline-cards h3,.sales-card h3{font-size:clamp(19px,2.1vw,29px)}
+.timeline-cards img{height:clamp(145px,15vw,205px)}
+.work-grid article,.about-partners-feature article,.more-work,.about-legal{padding:clamp(15px,2vw,25px)}
+@media(max-width:850px){.hero-scroll{display:none}}
+@media(max-width:650px){.map-stage{height:345px}}
+@media(max-width:600px){
+ :root,.about-page{--gutter:18px}
+ .hero{min-height:clamp(485px,calc(80svh - 57px),650px)}
+ .hero-copy{padding-top:96px}.hero h1{font-size:clamp(43px,12.5vw,65px);margin-bottom:13px}
+ .hero-grid{gap:23px;padding-bottom:16px}.hero-label{margin-bottom:15px}
+ .cards:not(.archive) .project-card{min-height:clamp(225px,65vw,305px)}
+ .report{min-height:230px}.detail-top{min-height:270px;padding:20px}
+ .contact-links a:not(.sub-link){font-size:clamp(20px,6vw,27px)}
+ .about-intro{padding-block:27px 19px}
+ .about-intro h1{font-size:clamp(32px,8.4vw,47px)}
+ .section-head h2,#partners .section-head h2,#map .section-head h2,.about-detail .section-head h2,.about h2,.contact h2{font-size:clamp(30px,8vw,45px)}
+ .timeline-cards img{height:135px}
+}
+
+/* Edge-to-edge visuals with the same compact typography and section heights. */
+:root{--content-width:none;--gutter:clamp(16px,2.4vw,36px)}
+.about-page{--gutter:clamp(16px,2.4vw,36px)}
+#projects .cards,#updates .updates,#map .map-grid,.detail-top,
+.about-page .work-grid,.about-page .timeline-cards{
+ margin-inline:calc(-1 * var(--gutter));
+}
+#projects .cards,#updates .updates{gap:3px}
+#projects .project-card,#updates .report,#map .map-grid,.detail-top{border-radius:0}
+#map .map-grid{border-inline:0}
+.about p:not(.eyebrow),.about-lead,.work-grid article p,.about-partners-feature article p,.more-work,.about-legal{max-inline-size:min(100%,70ch)}
+.about-page .about-property{max-height:460px}
+@media(max-width:600px){
+ :root,.about-page{--gutter:16px}
+ .contact-links{justify-self:start}
+}
